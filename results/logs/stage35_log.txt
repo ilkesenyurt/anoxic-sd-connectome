@@ -1,0 +1,134 @@
+stage35 started 2026-12-13 20:30
+-> runs\20261213_203001_v11_stage35
+=== V_BLOCK -30 and -35 mV (V_UNBLOCK -40), energy rate unchanged ===
+150013 neurons, 5174348 connections (whole brain)
+  20:30  male_vb30_R_seed0: healthy control started
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  20:30  male_vb30_R_seed0: healthy passed, death run started
+150013 neurons, 5174348 connections (whole brain)
+  20:30  male_vb30_Wdeg1_seed0: healthy control started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  20:31  male_vb30_Wdeg1_seed0: healthy passed, death run started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+150013 neurons, 5174348 connections (whole brain)
+  20:31  male_vb30_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  20:32  male_vb30_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+150013 neurons, 5174348 connections (whole brain)
+  20:32  male_vb35_R_seed0: healthy control started
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  20:33  male_vb35_R_seed0: healthy passed, death run started
+150013 neurons, 5174348 connections (whole brain)
+  20:33  male_vb35_Wdeg1_seed0: healthy control started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  20:34  male_vb35_Wdeg1_seed0: healthy passed, death run started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+[ok] male_vb30_Wdeg1_seed0  (180.7 min)
+  male_vb30_Wdeg1_seed0 (ok, t50 16.19)
+150013 neurons, 5174348 connections (whole brain)
+  23:31  male_vb35_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  23:31  male_vb35_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+[ok] male_vb30_Wdeg2_seed0  (183.3 min)
+  male_vb30_Wdeg2_seed0 (ok, t50 16.3)
+139255 neurons, 3732460 connections (whole brain)
+  23:35  female_vb30_R_seed0: healthy control started
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  23:36  female_vb30_R_seed0: healthy passed, death run started
+[ok] male_vb30_R_seed0  (188.5 min)
+  male_vb30_R_seed0 (ok, t50 22.59)
+139255 neurons, 3732460 connections (whole brain)
+  23:40  female_vb30_Wdeg1_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  23:40  female_vb30_Wdeg1_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+[ok] male_vb35_Wdeg1_seed0  (198.8 min)
+  male_vb35_Wdeg1_seed0 (ok, t50 12.24)
+139255 neurons, 3732460 connections (whole brain)
+  23:54  female_vb30_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  23:55  female_vb30_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+[ok] male_vb35_R_seed0  (219.6 min)
+  male_vb35_R_seed0 (ok, t50 17.12)
+139255 neurons, 3732460 connections (whole brain)
+  00:15  female_vb35_R_seed0: healthy control started
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  00:15  female_vb35_R_seed0: healthy passed, death run started
+[ok] female_vb30_Wdeg1_seed0  (74.6 min)
+  female_vb30_Wdeg1_seed0 (ok, t50 16.51)
+139255 neurons, 3732460 connections (whole brain)
+  00:54  female_vb35_Wdeg1_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  00:54  female_vb35_Wdeg1_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+[ok] female_vb30_Wdeg2_seed0  (68.9 min)
+  female_vb30_Wdeg2_seed0 (ok, t50 16.48)
+139255 neurons, 3732460 connections (whole brain)
+  01:04  female_vb35_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  01:04  female_vb35_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+[ok] female_vb30_R_seed0  (96.0 min)
+  female_vb30_R_seed0 (ok, t50 20.8)
+[ok] female_vb35_R_seed0  (123.3 min)
+  female_vb35_R_seed0 (ok, t50 15.78)
+[ok] female_vb35_Wdeg1_seed0  (87.4 min)
+  female_vb35_Wdeg1_seed0 (ok, t50 12.59)
+[ok] female_vb35_Wdeg2_seed0  (80.4 min)
+  female_vb35_Wdeg2_seed0 (ok, t50 12.58)
+[ok] male_vb35_Wdeg2_seed0  (178.4 min)
+  male_vb35_Wdeg2_seed0 (ok, t50 12.37)
+
+=== runs ===
+   sex setting    kind                     run status  t50_s  rate_pre_hz  first_sd_brain_s
+  male    vb30 rewired   male_vb30_Wdeg1_seed0     ok  16.19       21.704            30.755
+  male    vb30 rewired   male_vb30_Wdeg2_seed0     ok  16.30       18.715            30.825
+  male    vb30    real       male_vb30_R_seed0     ok  22.59       10.668            33.370
+  male    vb35 rewired   male_vb35_Wdeg1_seed0     ok  12.24       21.704            46.330
+  male    vb35    real       male_vb35_R_seed0     ok  17.12       10.668            49.825
+female    vb30 rewired female_vb30_Wdeg1_seed0     ok  16.51       19.358            29.375
+female    vb30 rewired female_vb30_Wdeg2_seed0     ok  16.48       20.449            29.300
+female    vb30    real     female_vb30_R_seed0     ok  20.80        8.751            33.315
+female    vb35    real     female_vb35_R_seed0     ok  15.78        8.751            47.525
+female    vb35 rewired female_vb35_Wdeg1_seed0     ok  12.59       19.358            44.395
+female    vb35 rewired female_vb35_Wdeg2_seed0     ok  12.58       20.449            44.330
+  male    vb35 rewired   male_vb35_Wdeg2_seed0     ok  12.37       18.715            46.425
+
+=== verdict (H30 fixed before the run) ===
+  female_vb30: {"real": 20.8, "rewired": [16.51, 16.48], "gap": 4.3, "real_after_all": true, "gap_vs_frozen": -2.43, "first_sd_gap": 3.98}
+  female_vb35: {"real": 15.78, "rewired": [12.59, 12.58], "gap": 3.19, "real_after_all": true, "gap_vs_frozen": -3.54, "first_sd_gap": 3.16}
+  male_vb30: {"real": 22.59, "rewired": [16.19, 16.3], "gap": 6.34, "real_after_all": true, "gap_vs_frozen": -2.33, "first_sd_gap": 2.58}
+  male_vb35: {"real": 17.12, "rewired": [12.24, 12.37], "gap": 4.82, "real_after_all": true, "gap_vs_frozen": -3.86, "first_sd_gap": 3.45}
+  H30: "PASS"
+
+stage35 finished 2026-12-14 02:29 (360 min)

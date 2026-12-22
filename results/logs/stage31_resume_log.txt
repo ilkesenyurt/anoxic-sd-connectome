@@ -1,0 +1,159 @@
+stage31 resume started 2026-11-17 22:23
+-> runs\20261117_060859_v11_stage31
+   leak fit (from the original calibration): {'female': 0.41766032580335033, 'male': 0.44727906900867276}
+   6 of 18 runs already finished; running 12:
+     male_swap_Wdeg2
+     male_noKspike_R
+     male_noKspike_Wdeg1
+     male_noKspike_Wdeg2
+     female_noEspike_Wdeg1
+     female_noEspike_Wdeg2
+     female_swap_R
+     female_swap_Wdeg1
+     female_swap_Wdeg2
+     female_noKspike_R
+     female_noKspike_Wdeg1
+     female_noKspike_Wdeg2
+150013 neurons, 5174348 connections (whole brain)
+  22:23  male_swap_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = swap
+  22:23  male_swap_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+150013 neurons, 5174348 connections (whole brain)
+  22:24  male_noKspike_R_seed0: healthy control started
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  22:24  male_noKspike_R_seed0: healthy passed, death run started
+150013 neurons, 5174348 connections (whole brain)
+  22:24  male_noKspike_Wdeg1_seed0: healthy control started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  22:25  male_noKspike_Wdeg1_seed0: healthy passed, death run started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+150013 neurons, 5174348 connections (whole brain)
+  22:25  male_noKspike_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  22:26  male_noKspike_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+139255 neurons, 3732460 connections (whole brain)
+  22:26  female_noEspike_Wdeg1_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  22:27  female_noEspike_Wdeg1_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+[ok] female_noEspike_Wdeg1_seed0  (54.1 min)
+  female_noEspike_Wdeg1_seed0 (ok, t50 14.135)
+139255 neurons, 3732460 connections (whole brain)
+  23:20  female_noEspike_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  23:20  female_noEspike_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+[ok] female_noEspike_Wdeg2_seed0  (38.9 min)
+  female_noEspike_Wdeg2_seed0 (ok, t50 14.065)
+139255 neurons, 3732460 connections (whole brain)
+  00:00  female_swap_R_seed0: healthy control started
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = swap
+  00:00  female_swap_R_seed0: healthy passed, death run started
+[ok] female_swap_R_seed0  (34.7 min)
+  female_swap_R_seed0 (ok, t50 20.59)
+139255 neurons, 3732460 connections (whole brain)
+  00:36  female_swap_Wdeg1_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  00:36  female_swap_Wdeg1_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+[ok] male_swap_Wdeg2_seed0  (144.9 min)
+  male_swap_Wdeg2_seed0 (ok, t50 14.05)
+139255 neurons, 3732460 connections (whole brain)
+  00:50  female_swap_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = swap
+  00:50  female_swap_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+[ok] female_swap_Wdeg1_seed0  (28.0 min)
+  female_swap_Wdeg1_seed0 (ok, t50 13.8)
+139255 neurons, 3732460 connections (whole brain)
+  01:07  female_noKspike_R_seed0: healthy control started
+  01:07  female_noKspike_R_seed0: healthy passed, death run started
+[ok] male_noKspike_Wdeg1_seed0  (164.2 min)
+  male_noKspike_Wdeg1_seed0 (ok, t50 50.035)
+139255 neurons, 3732460 connections (whole brain)
+  01:09  female_noKspike_Wdeg1_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  01:09  female_noKspike_Wdeg1_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+[ok] male_noKspike_Wdeg2_seed0  (173.1 min)
+  male_noKspike_Wdeg2_seed0 (ok, t50 50.045)
+139255 neurons, 3732460 connections (whole brain)
+  01:19  female_noKspike_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  01:20  female_noKspike_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+[ok] female_swap_Wdeg2_seed0  (31.4 min)
+  female_swap_Wdeg2_seed0 (ok, t50 13.705)
+[ok] male_noKspike_R_seed0  (179.1 min)
+  male_noKspike_R_seed0 (ok, t50 50.165)
+[ok] female_noKspike_Wdeg1_seed0  (54.6 min)
+  female_noKspike_Wdeg1_seed0 (ok, t50 53.11)
+[ok] female_noKspike_R_seed0  (56.5 min)
+  female_noKspike_R_seed0 (ok, t50 53.21)
+[ok] female_noKspike_Wdeg2_seed0  (48.5 min)
+  female_noKspike_Wdeg2_seed0 (ok, t50 53.105)
+
+=== official verdicts (reanalyse_29_31.py; reading rules of log row 133) ===
+   sex  setting    kind                         tag status  t50_s  rate_pre_hz  first_sd_all_s  first_sd_brain_s first_sd_region
+female noEspike    real     female_noEspike_R_seed0     ok 20.710        8.751          18.185            18.185            LO_L
+female noEspike rewired female_noEspike_Wdeg1_seed0     ok 14.135       19.358          12.845            12.845           LOP_L
+female noEspike rewired female_noEspike_Wdeg2_seed0     ok 14.065       20.449          12.685            12.685            ME_L
+female     swap    real         female_swap_R_seed0     ok 20.590        8.743          17.940            17.940           LOP_L
+female     swap rewired     female_swap_Wdeg1_seed0     ok 13.800       19.410          12.450            12.450           LOP_L
+female     swap rewired     female_swap_Wdeg2_seed0     ok 13.705       20.612          12.300            12.300            ME_L
+female noKspike    real     female_noKspike_R_seed0     ok 53.210        8.878          48.650            48.650            ME_L
+female noKspike rewired female_noKspike_Wdeg1_seed0     ok 53.110       18.797          48.550            48.550            ME_L
+female noKspike rewired female_noKspike_Wdeg2_seed0     ok 53.105       19.801          48.545            48.545            ME_L
+  male noEspike    real       male_noEspike_R_seed0     ok 22.845       10.668          15.985            16.055            none
+  male noEspike rewired   male_noEspike_Wdeg1_seed0     ok 14.295       21.704          13.425            13.425          LOP(R)
+  male noEspike rewired   male_noEspike_Wdeg2_seed0     ok 14.380       18.715          13.460            13.460          LOP(R)
+  male     swap    real           male_swap_R_seed0     ok 22.715       10.633          15.915            15.985            none
+  male     swap rewired       male_swap_Wdeg1_seed0     ok 13.950       21.708          13.005            13.005          LOP(R)
+  male     swap rewired       male_swap_Wdeg2_seed0     ok 14.050       18.780          13.065            13.065          LOP(R)
+  male noKspike    real       male_noKspike_R_seed0     ok 50.165       11.302          47.480            47.480           ME(L)
+  male noKspike rewired   male_noKspike_Wdeg1_seed0     ok 50.035       21.040          47.365            47.365           ME(L)
+  male noKspike rewired   male_noKspike_Wdeg2_seed0     ok 50.045       18.476          47.370            47.370           ME(L)
+H26_female: through K+ released by firing (as built into the model; a mechanism check) (r_K 0.02, r_E 0.98)
+H27_female: placement adds little beyond firing (r_S 1.02)
+H26_male: through K+ released by firing (as built into the model; a mechanism check) (r_K 0.01, r_E 0.98)
+H27_male: placement adds little beyond firing (r_S 1.01)
+  female_noEspike: {"complete": true, "missing": [], "real": 20.71, "rewired": [14.135, 14.065], "gap": 6.61, "real_after_all": true, "r": 0.98, "gap_vs_frozen": -0.12, "first_sd_brain_real": [18.185], "first_sd_brain_rewired": [12.845, 12.685]}
+  female_swap: {"complete": true, "missing": [], "real": 20.59, "rewired": [13.8, 13.705], "gap": 6.84, "real_after_all": true, "r": 1.02, "gap_vs_frozen": 0.11, "first_sd_brain_real": [17.94], "first_sd_brain_rewired": [12.45, 12.3]}
+  female_noKspike: {"complete": true, "missing": [], "real": 53.21, "rewired": [53.11, 53.105], "gap": 0.1, "real_after_all": true, "r": 0.02, "gap_vs_frozen": -6.63, "first_sd_brain_real": [48.65], "first_sd_brain_rewired": [48.55, 48.545]}
+  male_noEspike: {"complete": true, "missing": [], "real": 22.845, "rewired": [14.295, 14.38], "gap": 8.51, "real_after_all": true, "r": 0.98, "gap_vs_frozen": -0.16, "first_sd_brain_real": [16.055], "first_sd_brain_rewired": [13.425, 13.46]}
+  male_swap: {"complete": true, "missing": [], "real": 22.715, "rewired": [13.95, 14.05], "gap": 8.71, "real_after_all": true, "r": 1.01, "gap_vs_frozen": 0.04, "first_sd_brain_real": [15.985], "first_sd_brain_rewired": [13.005, 13.065]}
+  male_noKspike: {"complete": true, "missing": [], "real": 50.165, "rewired": [50.035, 50.045], "gap": 0.12, "real_after_all": true, "r": 0.01, "gap_vs_frozen": -8.55, "first_sd_brain_real": [47.48], "first_sd_brain_rewired": [47.365, 47.37]}
+
+stage31 resume finished 2026-11-18 02:07 (225 min)

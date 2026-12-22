@@ -1,0 +1,76 @@
+stage32 female re-run started 2026-11-18 02:07
+-> runs\20261118_020753_v11_stage32female
+=== female calibration on a fine grid (Shiu signs, real wiring; rule of log row 141) ===
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  female: drive -4.800 -> 0.00 Hz (blocked 0.000, K max 3.26)
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  female: drive -4.500 -> 0.00 Hz (blocked 0.000, K max 3.26)
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  female: drive -4.200 -> 12.62 Hz (blocked 0.000, K max 3.76)
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  female: drive -3.600 -> 13.07 Hz (blocked 0.000, K max 3.82)
+  female: drive -3.900 -> 12.90 Hz (blocked 0.000, K max 3.83)
+  female: drive -3.300 -> 13.25 Hz (blocked 0.000, K max 3.81)
+  female: drive -3.000 -> 13.51 Hz (blocked 0.000, K max 3.81)
+  female: drive -2.700 -> 13.72 Hz (blocked 0.000, K max 3.80)
+   sex  drive  rate_hz  blocked_end  K_max
+female   -4.8    0.000          0.0  3.264
+female   -4.5    0.000          0.0  3.264
+female   -4.2   12.620          0.0  3.763
+female   -3.9   12.898          0.0  3.829
+female   -3.6   13.071          0.0  3.816
+female   -3.3   13.248          0.0  3.812
+female   -3.0   13.513          0.0  3.814
+female   -2.7   13.720          0.0  3.799
+  no neighbouring firing grid points bracket 11.10 Hz -> no stable state near the healthy rate
+
+=== verdict (H28, row 138; female calibration rule row 141) ===
+  female: "NOT VALID: no stable state near the healthy rate (11.10 +- 1 Hz)"
+  male: {"drive": 1.431, "real": 25.41, "rewired": [14.87, 14.95], "gap": 10.5, "real_after_all": true, "frozen_gap": 8.67, "source": "runs\\20261117_111629_v11_stage32"}
+  H28: "female NOT VALID (no stable state); male PASS"
+
+stage32 female re-run finished 2026-11-18 02:51 (43 min)

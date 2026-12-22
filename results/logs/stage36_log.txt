@@ -1,0 +1,198 @@
+stage36 started 2026-12-14 02:45
+-> runs\20261214_024505_v11_stage36
+=== calibration: GABA x0.5, real wiring, drive re-tuned to the frozen healthy rate ===
+139255 neurons, 3732460 connections (whole brain)
+  GABA x0.5: 16,017 GABAergic neurons scaled
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  GABA x0.5: 16,017 GABAergic neurons scaled
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  GABA x0.5: 16,017 GABAergic neurons scaled
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+150013 neurons, 5174348 connections (whole brain)
+  GABA x0.5: 18,032 GABAergic neurons scaled
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+150013 neurons, 5174348 connections (whole brain)
+  GABA x0.5: 18,032 GABAergic neurons scaled
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  female: drive 2.8600 mV -> 13.31 Hz (blocked 0.000, K max 3.44)
+150013 neurons, 5174348 connections (whole brain)
+  GABA x0.5: 18,032 GABAergic neurons scaled
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  female: drive 1.8600 mV -> 9.71 Hz (blocked 0.000, K max 3.43)
+  female: drive 0.3600 mV -> 6.04 Hz (blocked 0.000, K max 3.41)
+  male: drive 2.9180 mV -> 19.65 Hz (blocked 0.000, K max 3.95)
+  male: drive 1.9180 mV -> 16.20 Hz (blocked 0.000, K max 3.91)
+  male: drive 0.4180 mV -> 12.25 Hz (blocked 0.000, K max 3.85)
+  calibrated drives: {'female': 2.2459, 'male': 0.5671}
+
+=== death runs: 12 ===
+150013 neurons, 5174348 connections (whole brain)
+  03:23  male_gaba05_R_seed0: healthy control started
+  GABA x0.5: 18,032 GABAergic neurons scaled
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  03:23  male_gaba05_R_seed0: healthy passed, death run started
+  GABA x0.5: 18,032 GABAergic neurons scaled
+150013 neurons, 5174348 connections (whole brain)
+  03:24  male_gaba05_Wdeg1_seed0: healthy control started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  GABA x0.5: 18,032 GABAergic neurons scaled
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  03:24  male_gaba05_Wdeg1_seed0: healthy passed, death run started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  GABA x0.5: 18,032 GABAergic neurons scaled
+150013 neurons, 5174348 connections (whole brain)
+  03:25  male_gaba05_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  GABA x0.5: 18,032 GABAergic neurons scaled
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  03:25  male_gaba05_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  GABA x0.5: 18,032 GABAergic neurons scaled
+150013 neurons, 5174348 connections (whole brain)
+  03:25  male_control_R_seed0: healthy control started
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  03:26  male_control_R_seed0: healthy passed, death run started
+150013 neurons, 5174348 connections (whole brain)
+  03:26  male_control_Wdeg1_seed0: healthy control started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  03:27  male_control_Wdeg1_seed0: healthy passed, death run started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+[ok] male_control_R_seed0  (152.7 min)
+  male_control_R_seed0 (ok, t50 26.99)
+150013 neurons, 5174348 connections (whole brain)
+  05:58  male_control_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  05:58  male_control_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+[ok] male_gaba05_R_seed0  (162.9 min)
+  male_gaba05_R_seed0 (ok, t50 22.045)
+139255 neurons, 3732460 connections (whole brain)
+  06:07  female_gaba05_R_seed0: healthy control started
+  GABA x0.5: 16,017 GABAergic neurons scaled
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  06:07  female_gaba05_R_seed0: healthy passed, death run started
+  GABA x0.5: 16,017 GABAergic neurons scaled
+[ok] male_control_Wdeg1_seed0  (167.1 min)
+  male_control_Wdeg1_seed0 (ok, t50 16.705)
+139255 neurons, 3732460 connections (whole brain)
+  06:15  female_gaba05_Wdeg1_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  GABA x0.5: 16,017 GABAergic neurons scaled
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  06:15  female_gaba05_Wdeg1_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  GABA x0.5: 16,017 GABAergic neurons scaled
+[ok] male_gaba05_Wdeg2_seed0  (173.0 min)
+  male_gaba05_Wdeg2_seed0 (ok, t50 13.16)
+[ok] male_gaba05_Wdeg1_seed0  (175.2 min)
+  male_gaba05_Wdeg1_seed0 (ok, t50 12.905)
+139255 neurons, 3732460 connections (whole brain)
+  06:20  female_gaba05_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  GABA x0.5: 16,017 GABAergic neurons scaled
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  06:21  female_gaba05_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  GABA x0.5: 16,017 GABAergic neurons scaled
+139255 neurons, 3732460 connections (whole brain)
+  06:22  female_control_R_seed0: healthy control started
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  06:23  female_control_R_seed0: healthy passed, death run started
+[ok] female_gaba05_Wdeg1_seed0  (40.4 min)
+  female_gaba05_Wdeg1_seed0 (ok, t50 11.03)
+139255 neurons, 3732460 connections (whole brain)
+  06:55  female_control_Wdeg1_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  06:56  female_control_Wdeg1_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+[ok] female_gaba05_R_seed0  (49.7 min)
+  female_gaba05_R_seed0 (ok, t50 17.335)
+139255 neurons, 3732460 connections (whole brain)
+  06:57  female_control_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  06:58  female_control_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+[ok] female_gaba05_Wdeg2_seed0  (38.3 min)
+  female_gaba05_Wdeg2_seed0 (ok, t50 11.075)
+[ok] female_control_R_seed0  (48.4 min)
+  female_control_R_seed0 (ok, t50 21.915)
+[ok] female_control_Wdeg1_seed0  (29.5 min)
+  female_control_Wdeg1_seed0 (ok, t50 14.745)
+[ok] female_control_Wdeg2_seed0  (28.5 min)
+  female_control_Wdeg2_seed0 (ok, t50 14.67)
+[ok] male_control_Wdeg2_seed0  (113.8 min)
+  male_control_Wdeg2_seed0 (ok, t50 16.85)
+
+=== runs ===
+   sex   group    kind                        run status  t50_s  rate_pre_hz  rate_m40_hz  slope_hz_per_mV
+  male control    real       male_control_R_seed0     ok 26.990        4.846       42.740            3.542
+  male  gaba05    real        male_gaba05_R_seed0     ok 22.045       10.722       59.433            4.624
+  male control rewired   male_control_Wdeg1_seed0     ok 16.705        0.918       78.799            6.350
+  male  gaba05 rewired    male_gaba05_Wdeg2_seed0     ok 13.160        1.207      110.015            7.840
+  male  gaba05 rewired    male_gaba05_Wdeg1_seed0     ok 12.905        8.185      110.106            7.124
+female  gaba05 rewired  female_gaba05_Wdeg1_seed0     ok 11.030       34.785      116.131            6.155
+female  gaba05    real      female_gaba05_R_seed0     ok 17.335        9.140       66.842            5.308
+female  gaba05 rewired  female_gaba05_Wdeg2_seed0     ok 11.075       35.190      115.489            6.128
+female control    real     female_control_R_seed0     ok 21.915        5.510       49.496            3.975
+female control rewired female_control_Wdeg1_seed0     ok 14.745       11.184       83.649            5.831
+female control rewired female_control_Wdeg2_seed0     ok 14.670       10.997       84.209            5.804
+  male control rewired   male_control_Wdeg2_seed0     ok 16.850        0.862       77.764            6.373
+
+=== verdict (H31 fixed before the run) ===
+  drive: {"female": 2.2459, "male": 0.5671}
+  female: {"gaba05": {"real": 17.34, "rewired": [11.03, 11.07], "gap": 6.28}, "control": {"real": 21.91, "rewired": [14.74, 14.67], "gap": 7.21}, "ratio": 0.871, "interpretable": true}
+  male: {"gaba05": {"real": 22.05, "rewired": [13.16, 12.9], "gap": 9.01}, "control": {"real": 26.99, "rewired": [16.7, 16.85], "gap": 10.21}, "ratio": 0.882, "interpretable": true}
+  H31: "NOT SUPPORTED: ratio >= 0.67 in both sexes"
+
+stage36 finished 2026-12-14 07:52 (307 min)

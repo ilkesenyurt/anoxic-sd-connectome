@@ -1,0 +1,420 @@
+stage30 started 2026-11-16 05:11
+-> runs\20261116_051157_v11_stage30
+=== calibration (2 sexes x 4 variants x rewirings [2, 3]) ===
+150013 neurons, 5174348 connections (whole brain)
+  rewiring 'keep_loops': 4,636,676 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+150013 neurons, 5174348 connections (whole brain)
+  rewiring 'keep_loops': 4,636,676 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+150013 neurons, 5174348 connections (whole brain)
+  rewiring 'keep_loops': 4,636,676 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+150013 neurons, 5174348 connections (whole brain)
+  rewiring 'keep_loops': 4,636,676 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+150013 neurons, 5174348 connections (whole brain)
+  keepEI (seed 2): loop connections 537,672 (10,260,042 synapses); kept real 845,280 non-loop E-I connections (10,260,046 synapses, pool 2,055,679); rewired 4,329,068 of 5,174,348; self-connections left 0
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  male keep rewiring 2: drive 4.507 -> 11.43 Hz (blocked 0.000, K max 3.44)
+150013 neurons, 5174348 connections (whole brain)
+  keepEI (seed 2): loop connections 537,672 (10,260,042 synapses); kept real 845,280 non-loop E-I connections (10,260,046 synapses, pool 2,055,679); rewired 4,329,068 of 5,174,348; self-connections left 0
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  male keep rewiring 2: drive 5.107 -> 13.87 Hz (blocked 0.000, K max 3.48)
+150013 neurons, 5174348 connections (whole brain)
+  male keep rewiring 3: drive 4.507 -> 11.40 Hz (blocked 0.000, K max 3.44)
+  keepEI (seed 3): loop connections 537,672 (10,260,042 synapses); kept real 847,246 non-loop E-I connections (10,260,043 synapses, pool 2,055,679); rewired 4,327,102 of 5,174,348; self-connections left 0
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  male keep rewiring 3: drive 5.107 -> 13.83 Hz (blocked 0.000, K max 3.47)
+150013 neurons, 5174348 connections (whole brain)
+  keepEI (seed 3): loop connections 537,672 (10,260,042 synapses); kept real 847,246 non-loop E-I connections (10,260,043 synapses, pool 2,055,679); rewired 4,327,102 of 5,174,348; self-connections left 0
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+150013 neurons, 5174348 connections (whole brain)
+  keepEIs (seed 2): loop connections 537,672 (10,260,042 synapses, mean 19.08); kept real 537,672 non-loop E-I connections (10,124,891 synapses, mean 18.83; E->I 268,836 vs loop 268,836); unmatched 0; rewired 4,636,676 of 5,174,348; self-connections left 0
+  male keepEI rewiring 2: drive 3.811 -> 11.26 Hz (blocked 0.000, K max 3.41)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+150013 neurons, 5174348 connections (whole brain)
+  keepEIs (seed 2): loop connections 537,672 (10,260,042 synapses, mean 19.08); kept real 537,672 non-loop E-I connections (10,124,891 synapses, mean 18.83; E->I 268,836 vs loop 268,836); unmatched 0; rewired 4,636,676 of 5,174,348; self-connections left 0
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  male keepEI rewiring 2: drive 4.411 -> 14.23 Hz (blocked 0.000, K max 3.45)
+150013 neurons, 5174348 connections (whole brain)
+  keepEIs (seed 3): loop connections 537,672 (10,260,042 synapses, mean 19.08); kept real 537,672 non-loop E-I connections (10,124,891 synapses, mean 18.83; E->I 268,836 vs loop 268,836); unmatched 0; rewired 4,636,676 of 5,174,348; self-connections left 0
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  male keepEI rewiring 3: drive 3.811 -> 11.13 Hz (blocked 0.000, K max 3.41)
+150013 neurons, 5174348 connections (whole brain)
+  keepEIs (seed 3): loop connections 537,672 (10,260,042 synapses, mean 19.08); kept real 537,672 non-loop E-I connections (10,124,891 synapses, mean 18.83; E->I 268,836 vs loop 268,836); unmatched 0; rewired 4,636,676 of 5,174,348; self-connections left 0
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  male keepEI rewiring 3: drive 4.411 -> 14.07 Hz (blocked 0.000, K max 3.45)
+  male keepEIs rewiring 2: drive 3.759 -> 11.24 Hz (blocked 0.000, K max 3.41)
+150013 neurons, 5174348 connections (whole brain)
+  keepShuf (seed 2): loop connections 537,672 (10,260,042 synapses, mean 19.08; E->I 268,836) shuffled within their sets; still reciprocal after shuffling 4,677 (0.87%); other connections rewired 4,636,676; self-connections left 0
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+150013 neurons, 5174348 connections (whole brain)
+  keepShuf (seed 2): loop connections 537,672 (10,260,042 synapses, mean 19.08; E->I 268,836) shuffled within their sets; still reciprocal after shuffling 4,677 (0.87%); other connections rewired 4,636,676; self-connections left 0
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  male keepEIs rewiring 2: drive 4.359 -> 14.29 Hz (blocked 0.000, K max 3.45)
+150013 neurons, 5174348 connections (whole brain)
+  keepShuf (seed 3): loop connections 537,672 (10,260,042 synapses, mean 19.08; E->I 268,836) shuffled within their sets; still reciprocal after shuffling 4,485 (0.83%); other connections rewired 4,636,676; self-connections left 0
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  male keepEIs rewiring 3: drive 3.759 -> 11.15 Hz (blocked 0.000, K max 3.41)
+150013 neurons, 5174348 connections (whole brain)
+  keepShuf (seed 3): loop connections 537,672 (10,260,042 synapses, mean 19.08; E->I 268,836) shuffled within their sets; still reciprocal after shuffling 4,485 (0.83%); other connections rewired 4,636,676; self-connections left 0
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  male keepEIs rewiring 3: drive 4.359 -> 14.19 Hz (blocked 0.000, K max 3.45)
+139255 neurons, 3732460 connections (whole brain)
+  rewiring 'keep_loops': 3,378,830 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  male keepShuf rewiring 2: drive 4.448 -> 11.37 Hz (blocked 0.000, K max 3.43)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  rewiring 'keep_loops': 3,378,830 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  male keepShuf rewiring 2: drive 5.048 -> 13.85 Hz (blocked 0.000, K max 3.47)
+139255 neurons, 3732460 connections (whole brain)
+  rewiring 'keep_loops': 3,378,830 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  male keepShuf rewiring 3: drive 4.448 -> 11.36 Hz (blocked 0.000, K max 3.43)
+139255 neurons, 3732460 connections (whole brain)
+  rewiring 'keep_loops': 3,378,830 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  male keepShuf rewiring 3: drive 5.048 -> 13.87 Hz (blocked 0.000, K max 3.47)
+  female keep rewiring 2: drive 3.953 -> 9.99 Hz (blocked 0.000, K max 3.37)
+139255 neurons, 3732460 connections (whole brain)
+  keepEI (seed 2): loop connections 353,630 (6,435,635 synapses); kept real 531,271 non-loop E-I connections (6,435,645 synapses, pool 1,311,335); rewired 3,201,189 of 3,732,460; self-connections left 0
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  keepEI (seed 2): loop connections 353,630 (6,435,635 synapses); kept real 531,271 non-loop E-I connections (6,435,645 synapses, pool 1,311,335); rewired 3,201,189 of 3,732,460; self-connections left 0
+  female keep rewiring 2: drive 4.553 -> 12.51 Hz (blocked 0.000, K max 3.39)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  keepEI (seed 3): loop connections 353,630 (6,435,635 synapses); kept real 530,662 non-loop E-I connections (6,435,640 synapses, pool 1,311,335); rewired 3,201,798 of 3,732,460; self-connections left 0
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  female keep rewiring 3: drive 3.953 -> 9.94 Hz (blocked 0.000, K max 3.37)
+139255 neurons, 3732460 connections (whole brain)
+  keepEI (seed 3): loop connections 353,630 (6,435,635 synapses); kept real 530,662 non-loop E-I connections (6,435,640 synapses, pool 1,311,335); rewired 3,201,798 of 3,732,460; self-connections left 0
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  female keep rewiring 3: drive 4.553 -> 12.45 Hz (blocked 0.000, K max 3.39)
+139255 neurons, 3732460 connections (whole brain)
+  keepEIs (seed 2): loop connections 353,630 (6,435,635 synapses, mean 18.20); kept real 353,630 non-loop E-I connections (6,368,705 synapses, mean 18.01; E->I 176,815 vs loop 176,815); unmatched 0; rewired 3,378,830 of 3,732,460; self-connections left 0
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  female keepEI rewiring 2: drive 3.326 -> 9.62 Hz (blocked 0.000, K max 3.37)
+139255 neurons, 3732460 connections (whole brain)
+  keepEIs (seed 2): loop connections 353,630 (6,435,635 synapses, mean 18.20); kept real 353,630 non-loop E-I connections (6,368,705 synapses, mean 18.01; E->I 176,815 vs loop 176,815); unmatched 0; rewired 3,378,830 of 3,732,460; self-connections left 0
+  female keepEI rewiring 2: drive 3.926 -> 12.57 Hz (blocked 0.000, K max 3.41)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  keepEIs (seed 3): loop connections 353,630 (6,435,635 synapses, mean 18.20); kept real 353,630 non-loop E-I connections (6,368,705 synapses, mean 18.01; E->I 176,815 vs loop 176,815); unmatched 0; rewired 3,378,830 of 3,732,460; self-connections left 0
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  female keepEI rewiring 3: drive 3.326 -> 9.68 Hz (blocked 0.000, K max 3.38)
+139255 neurons, 3732460 connections (whole brain)
+  keepEIs (seed 3): loop connections 353,630 (6,435,635 synapses, mean 18.20); kept real 353,630 non-loop E-I connections (6,368,705 synapses, mean 18.01; E->I 176,815 vs loop 176,815); unmatched 0; rewired 3,378,830 of 3,732,460; self-connections left 0
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  female keepEI rewiring 3: drive 3.926 -> 12.66 Hz (blocked 0.000, K max 3.41)
+139255 neurons, 3732460 connections (whole brain)
+  keepShuf (seed 2): loop connections 353,630 (6,435,635 synapses, mean 18.20; E->I 176,815) shuffled within their sets; still reciprocal after shuffling 4,151 (1.17%); other connections rewired 3,378,830; self-connections left 0
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  female keepEIs rewiring 2: drive 3.283 -> 9.50 Hz (blocked 0.000, K max 3.37)
+  female keepEIs rewiring 2: drive 3.883 -> 12.54 Hz (blocked 0.000, K max 3.41)
+139255 neurons, 3732460 connections (whole brain)
+  keepShuf (seed 3): loop connections 353,630 (6,435,635 synapses, mean 18.20; E->I 176,815) shuffled within their sets; still reciprocal after shuffling 4,153 (1.17%); other connections rewired 3,378,830; self-connections left 0
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  keepShuf (seed 2): loop connections 353,630 (6,435,635 synapses, mean 18.20; E->I 176,815) shuffled within their sets; still reciprocal after shuffling 4,151 (1.17%); other connections rewired 3,378,830; self-connections left 0
+  female keepEIs rewiring 3: drive 3.283 -> 9.52 Hz (blocked 0.000, K max 3.38)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  keepShuf (seed 3): loop connections 353,630 (6,435,635 synapses, mean 18.20; E->I 176,815) shuffled within their sets; still reciprocal after shuffling 4,153 (1.17%); other connections rewired 3,378,830; self-connections left 0
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  female keepEIs rewiring 3: drive 3.883 -> 12.52 Hz (blocked 0.000, K max 3.41)
+  female keepShuf rewiring 2: drive 3.882 -> 9.72 Hz (blocked 0.000, K max 3.37)
+  female keepShuf rewiring 3: drive 3.882 -> 9.83 Hz (blocked 0.000, K max 3.38)
+  female keepShuf rewiring 2: drive 4.482 -> 12.24 Hz (blocked 0.000, K max 3.40)
+  female keepShuf rewiring 3: drive 4.482 -> 12.38 Hz (blocked 0.000, K max 3.40)
+  matched drives: {'female_keep2': 4.218, 'female_keep3': 4.23, 'female_keepEI2': 3.628, 'female_keepEI3': 3.612, 'female_keepEIs2': 3.598, 'female_keepEIs3': 3.599, 'female_keepShuf2': 4.211, 'female_keepShuf3': 4.181, 'male_keep2': 4.804, 'male_keep3': 4.813, 'male_keepEI2': 4.09, 'male_keepEI3': 4.119, 'male_keepEIs2': 4.034, 'male_keepEIs3': 4.053, 'male_keepShuf2': 4.754, 'male_keepShuf3': 4.754}
+
+=== death runs: 16 ===
+150013 neurons, 5174348 connections (whole brain)
+  08:10  male_keep2M_seed0: healthy control started
+  rewiring 'keep_loops': 4,636,676 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  08:10  male_keep2M_seed0: healthy passed, death run started
+  rewiring 'keep_loops': 4,636,676 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+150013 neurons, 5174348 connections (whole brain)
+  08:11  male_keep3M_seed0: healthy control started
+  rewiring 'keep_loops': 4,636,676 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  08:11  male_keep3M_seed0: healthy passed, death run started
+  rewiring 'keep_loops': 4,636,676 of 5,174,348 connections rewired (537,672 are E-I loop connections)
+150013 neurons, 5174348 connections (whole brain)
+  keepEI (seed 2): loop connections 537,672 (10,260,042 synapses); kept real 845,280 non-loop E-I connections (10,260,046 synapses, pool 2,055,679); rewired 4,329,068 of 5,174,348; self-connections left 0
+  08:12  male_keepEI2M_seed0: healthy control started
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  08:12  male_keepEI2M_seed0: healthy passed, death run started
+150013 neurons, 5174348 connections (whole brain)
+  keepEI (seed 3): loop connections 537,672 (10,260,042 synapses); kept real 847,246 non-loop E-I connections (10,260,043 synapses, pool 2,055,679); rewired 4,327,102 of 5,174,348; self-connections left 0
+  08:13  male_keepEI3M_seed0: healthy control started
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  08:13  male_keepEI3M_seed0: healthy passed, death run started
+150013 neurons, 5174348 connections (whole brain)
+  keepEIs (seed 2): loop connections 537,672 (10,260,042 synapses, mean 19.08); kept real 537,672 non-loop E-I connections (10,124,891 synapses, mean 18.83; E->I 268,836 vs loop 268,836); unmatched 0; rewired 4,636,676 of 5,174,348; self-connections left 0
+  08:14  male_keepEIs2M_seed0: healthy control started
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  08:14  male_keepEIs2M_seed0: healthy passed, death run started
+[ok] male_keep3M_seed0  (98.8 min)
+  male_keep3M_seed0 (ok, t50 20.75)
+150013 neurons, 5174348 connections (whole brain)
+  keepEIs (seed 3): loop connections 537,672 (10,260,042 synapses, mean 19.08); kept real 537,672 non-loop E-I connections (10,124,891 synapses, mean 18.83; E->I 268,836 vs loop 268,836); unmatched 0; rewired 4,636,676 of 5,174,348; self-connections left 0
+  09:50  male_keepEIs3M_seed0: healthy control started
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  09:50  male_keepEIs3M_seed0: healthy passed, death run started
+[ok] male_keep2M_seed0  (100.9 min)
+  male_keep2M_seed0 (ok, t50 20.765)
+150013 neurons, 5174348 connections (whole brain)
+  keepShuf (seed 2): loop connections 537,672 (10,260,042 synapses, mean 19.08; E->I 268,836) shuffled within their sets; still reciprocal after shuffling 4,677 (0.87%); other connections rewired 4,636,676; self-connections left 0
+  09:52  male_keepShuf2M_seed0: healthy control started
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  09:52  male_keepShuf2M_seed0: healthy passed, death run started
+[ok] male_keepEI2M_seed0  (109.1 min)
+  male_keepEI2M_seed0 (ok, t50 18.725)
+[ok] male_keepEI3M_seed0  (108.9 min)
+  male_keepEI3M_seed0 (ok, t50 18.63)
+150013 neurons, 5174348 connections (whole brain)
+  keepShuf (seed 3): loop connections 537,672 (10,260,042 synapses, mean 19.08; E->I 268,836) shuffled within their sets; still reciprocal after shuffling 4,485 (0.83%); other connections rewired 4,636,676; self-connections left 0
+  10:02  male_keepShuf3M_seed0: healthy control started
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  10:03  male_keepShuf3M_seed0: healthy passed, death run started
+139255 neurons, 3732460 connections (whole brain)
+  10:04  female_keep2M_seed0: healthy control started
+  rewiring 'keep_loops': 3,378,830 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+[ok] male_keepEIs2M_seed0  (111.0 min)
+  male_keepEIs2M_seed0 (ok, t50 18.23)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  10:04  female_keep2M_seed0: healthy passed, death run started
+  rewiring 'keep_loops': 3,378,830 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+139255 neurons, 3732460 connections (whole brain)
+  10:08  female_keep3M_seed0: healthy control started
+  rewiring 'keep_loops': 3,378,830 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  10:08  female_keep3M_seed0: healthy passed, death run started
+  rewiring 'keep_loops': 3,378,830 of 3,732,460 connections rewired (353,630 are E-I loop connections)
+[ok] female_keep2M_seed0  (47.8 min)
+  female_keep2M_seed0 (ok, t50 20.185)
+139255 neurons, 3732460 connections (whole brain)
+  keepEI (seed 2): loop connections 353,630 (6,435,635 synapses); kept real 531,271 non-loop E-I connections (6,435,645 synapses, pool 1,311,335); rewired 3,201,189 of 3,732,460; self-connections left 0
+  10:52  female_keepEI2M_seed0: healthy control started
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  10:52  female_keepEI2M_seed0: healthy passed, death run started
+[ok] female_keep3M_seed0  (46.9 min)
+  female_keep3M_seed0 (ok, t50 20.33)
+139255 neurons, 3732460 connections (whole brain)
+  keepEI (seed 3): loop connections 353,630 (6,435,635 synapses); kept real 530,662 non-loop E-I connections (6,435,640 synapses, pool 1,311,335); rewired 3,201,798 of 3,732,460; self-connections left 0
+  10:55  female_keepEI3M_seed0: healthy control started
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  10:56  female_keepEI3M_seed0: healthy passed, death run started
+[ok] female_keepEI2M_seed0  (34.0 min)
+  female_keepEI2M_seed0 (ok, t50 18.07)
+139255 neurons, 3732460 connections (whole brain)
+  keepEIs (seed 2): loop connections 353,630 (6,435,635 synapses, mean 18.20); kept real 353,630 non-loop E-I connections (6,368,705 synapses, mean 18.01; E->I 176,815 vs loop 176,815); unmatched 0; rewired 3,378,830 of 3,732,460; self-connections left 0
+  11:27  female_keepEIs2M_seed0: healthy control started
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  11:28  female_keepEIs2M_seed0: healthy passed, death run started
+[ok] female_keepEI3M_seed0  (33.3 min)
+  female_keepEI3M_seed0 (ok, t50 17.95)
+139255 neurons, 3732460 connections (whole brain)
+  keepEIs (seed 3): loop connections 353,630 (6,435,635 synapses, mean 18.20); kept real 353,630 non-loop E-I connections (6,368,705 synapses, mean 18.01; E->I 176,815 vs loop 176,815); unmatched 0; rewired 3,378,830 of 3,732,460; self-connections left 0
+  11:31  female_keepEIs3M_seed0: healthy control started
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  11:31  female_keepEIs3M_seed0: healthy passed, death run started
+[ok] male_keepShuf2M_seed0  (111.7 min)
+  male_keepShuf2M_seed0 (ok, t50 20.9)
+139255 neurons, 3732460 connections (whole brain)
+  keepShuf (seed 2): loop connections 353,630 (6,435,635 synapses, mean 18.20; E->I 176,815) shuffled within their sets; still reciprocal after shuffling 4,151 (1.17%); other connections rewired 3,378,830; self-connections left 0
+  11:47  female_keepShuf2M_seed0: healthy control started
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  11:47  female_keepShuf2M_seed0: healthy passed, death run started
+[ok] male_keepEIs3M_seed0  (120.6 min)
+  male_keepEIs3M_seed0 (ok, t50 18.23)
+139255 neurons, 3732460 connections (whole brain)
+  keepShuf (seed 3): loop connections 353,630 (6,435,635 synapses, mean 18.20; E->I 176,815) shuffled within their sets; still reciprocal after shuffling 4,153 (1.17%); other connections rewired 3,378,830; self-connections left 0
+  11:51  female_keepShuf3M_seed0: healthy control started
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  11:51  female_keepShuf3M_seed0: healthy passed, death run started
+[ok] male_keepShuf3M_seed0  (115.8 min)
+  male_keepShuf3M_seed0 (ok, t50 20.99)
+[ok] female_keepEIs2M_seed0  (33.6 min)
+  female_keepEIs2M_seed0 (ok, t50 17.93)
+[ok] female_keepEIs3M_seed0  (34.1 min)
+  female_keepEIs3M_seed0 (ok, t50 17.715)
+[ok] female_keepShuf2M_seed0  (25.5 min)
+  female_keepShuf2M_seed0 (ok, t50 20.205)
+[ok] female_keepShuf3M_seed0  (23.6 min)
+  female_keepShuf3M_seed0 (ok, t50 20.205)
+
+=== runs (seed 1 from stages 26-28) ===
+   sex      var  seed_rw                         run  t50_s  recovery  rate_pre_hz  rate_at_m40  slope_hz_per_mV
+female     keep        1     female_keep1M (stage26)  20.36      0.97          NaN          NaN              NaN
+female     keep        2         female_keep2M_seed0  20.18      0.94         8.82        54.77             3.97
+female     keep        3         female_keep3M_seed0  20.33      0.97         8.83        54.42             3.95
+female   keepEI        1   female_keepEI1M (stage26)  18.01      0.51          NaN          NaN              NaN
+female   keepEI        2       female_keepEI2M_seed0  18.07      0.53         8.51        62.13             4.51
+female   keepEI        3       female_keepEI3M_seed0  17.95      0.50         8.51        62.47             4.55
+female  keepEIs        1  female_keepEIs1M (stage27)  17.71      0.46          NaN          NaN              NaN
+female  keepEIs        2      female_keepEIs2M_seed0  17.93      0.50         8.41        63.00             4.59
+female  keepEIs        3      female_keepEIs3M_seed0  17.72      0.46         8.46        63.70             4.66
+female keepShuf        1 female_keepShuf1M (stage28)  20.07      0.91          NaN          NaN              NaN
+female keepShuf        2     female_keepShuf2M_seed0  20.20      0.94         8.81        54.83             3.95
+female keepShuf        3     female_keepShuf3M_seed0  20.20      0.94         8.80        55.01             3.95
+  male     keep        1       male_keep1M (stage26)  20.77      0.73          NaN          NaN              NaN
+  male     keep        2           male_keep2M_seed0  20.76      0.73        10.36        55.68             3.97
+  male     keep        3           male_keep3M_seed0  20.75      0.72        10.36        55.57             3.97
+  male   keepEI        1     male_keepEI1M (stage26)  18.69      0.43          NaN          NaN              NaN
+  male   keepEI        2         male_keepEI2M_seed0  18.73      0.44         9.94        62.48             4.48
+  male   keepEI        3         male_keepEI3M_seed0  18.63      0.43         9.96        62.43             4.50
+  male  keepEIs        1    male_keepEIs1M (stage27)  18.25      0.37          NaN          NaN              NaN
+  male  keepEIs        2        male_keepEIs2M_seed0  18.23      0.37         9.87        64.19             4.63
+  male  keepEIs        3        male_keepEIs3M_seed0  18.23      0.37         9.89        64.20             4.62
+  male keepShuf        1   male_keepShuf1M (stage28)  20.88      0.74          NaN          NaN              NaN
+  male keepShuf        2       male_keepShuf2M_seed0  20.90      0.75        10.31        55.78             3.94
+  male keepShuf        3       male_keepShuf3M_seed0  20.99      0.76        10.32        55.62             3.93
+
+=== verdict (H22-H24 fixed before the run) ===
+  keep_female: {"n": 3, "recoveries": [0.97, 0.94, 0.97], "mean": 0.96, "sd": 0.02}
+  keepEI_female: {"n": 3, "recoveries": [0.51, 0.53, 0.5], "mean": 0.51, "sd": 0.01}
+  keepEIs_female: {"n": 3, "recoveries": [0.46, 0.5, 0.46], "mean": 0.47, "sd": 0.02}
+  keepShuf_female: {"n": 3, "recoveries": [0.91, 0.94, 0.94], "mean": 0.93, "sd": 0.02}
+  keep_male: {"n": 3, "recoveries": [0.73, 0.73, 0.72], "mean": 0.73, "sd": 0.0}
+  keepEI_male: {"n": 3, "recoveries": [0.43, 0.44, 0.43], "mean": 0.43, "sd": 0.01}
+  keepEIs_male: {"n": 3, "recoveries": [0.37, 0.37, 0.37], "mean": 0.37, "sd": 0.0}
+  keepShuf_male: {"n": 3, "recoveries": [0.74, 0.75, 0.76], "mean": 0.75, "sd": 0.01}
+  g_female: 0.95
+  f_female: -0.1
+  H17_reading_female: "partly general"
+  H18_reading_female: "strength explains little"
+  g_male: 1.06
+  f_male: -0.21
+  H17_reading_male: "partly general"
+  H18_reading_male: "strength explains little"
+  H22: "PASS"
+  H23: "PASS"
+  H24: "PASS"
+
+stage30 finished 2026-11-16 12:14 (423 min)

@@ -1,0 +1,158 @@
+stage32 started 2026-11-16 21:14
+waiting for stage31 to finish (stage31_log.txt) ...
+waited 14 h without stage31 finishing; starting anyway
+-> runs\20261117_111629_v11_stage32
+=== calibration (Shiu signs, real wiring) ===
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+150013 neurons, 5174348 connections (whole brain)
+  Shiu signs: 9,012 neurons made excitatory {'HIST': 5911, 'UNK': 2599, 'DA': 392, 'OCT': 63, 'SER': 47}
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+150013 neurons, 5174348 connections (whole brain)
+  Shiu signs: 9,012 neurons made excitatory {'HIST': 5911, 'UNK': 2599, 'DA': 392, 'OCT': 63, 'SER': 47}
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  female: drive 3.360 -> 29.47 Hz (blocked 0.000, K max 3.98)
+150013 neurons, 5174348 connections (whole brain)
+  Shiu signs: 9,012 neurons made excitatory {'HIST': 5911, 'UNK': 2599, 'DA': 392, 'OCT': 63, 'SER': 47}
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  female: drive 1.860 -> 23.20 Hz (blocked 0.000, K max 3.94)
+  female: drive 0.360 -> 18.60 Hz (blocked 0.000, K max 3.91)
+  male: drive 3.418 -> 18.01 Hz (blocked 0.000, K max 3.83)
+  male: drive 2.418 -> 14.98 Hz (blocked 0.000, K max 3.80)
+  male: drive 1.418 -> 12.61 Hz (blocked 0.000, K max 3.76)
+  round 2: [('female', -2.392), ('female', -1.792)]
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  female: drive -2.392 -> 14.08 Hz (blocked 0.000, K max 3.85)
+  female: drive -1.792 -> 14.68 Hz (blocked 0.000, K max 3.86)
+  round 3: [('female', -5.677), ('female', -5.077)]
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  female: drive -5.677 -> 0.00 Hz (blocked 0.000, K max 3.26)
+  female: drive -5.077 -> 0.00 Hz (blocked 0.000, K max 3.26)
+  drives (Shiu signs, real brain at its frozen healthy rate): {'male': 1.431, 'female': -2.96}
+
+=== death runs: 6 ===
+150013 neurons, 5174348 connections (whole brain)
+  Shiu signs: 9,012 neurons made excitatory {'HIST': 5911, 'UNK': 2599, 'DA': 392, 'OCT': 63, 'SER': 47}
+  12:27  male_shiu_R_seed0: healthy control started
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  12:27  male_shiu_R_seed0: healthy passed, death run started
+150013 neurons, 5174348 connections (whole brain)
+  Shiu signs: 9,012 neurons made excitatory {'HIST': 5911, 'UNK': 2599, 'DA': 392, 'OCT': 63, 'SER': 47}
+  12:28  male_shiu_Wdeg1_seed0: healthy control started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (561,054 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  12:28  male_shiu_Wdeg1_seed0: healthy passed, death run started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (561,054 are E-I loop connections)
+150013 neurons, 5174348 connections (whole brain)
+  Shiu signs: 9,012 neurons made excitatory {'HIST': 5911, 'UNK': 2599, 'DA': 392, 'OCT': 63, 'SER': 47}
+  12:28  male_shiu_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (561,054 are E-I loop connections)
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  12:29  male_shiu_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 5,174,348 of 5,174,348 connections rewired (561,054 are E-I loop connections)
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  12:29  female_shiu_R_seed0: healthy control started
+  280 neurons had no synapses in the cube file; placed at their marked point
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  12:30  female_shiu_Wdeg1_seed0: healthy control started
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  12:30  female_shiu_R_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (388,590 are E-I loop connections)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  12:31  female_shiu_Wdeg1_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (388,590 are E-I loop connections)
+[ok] female_shiu_Wdeg1_seed0  (95.3 min)
+  female_shiu_Wdeg1_seed0 (ok, t50 17.635)
+139255 neurons, 3732460 connections (whole brain)
+  Shiu signs: 21,335 neurons made excitatory {'UNK': 19658, 'SER': 1021, 'DA': 584, 'OCT': 72}
+  14:06  female_shiu_Wdeg2_seed0: healthy control started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (388,590 are E-I loop connections)
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  14:06  female_shiu_Wdeg2_seed0: healthy passed, death run started
+  rewiring 'degree': 3,732,460 of 3,732,460 connections rewired (388,590 are E-I loop connections)
+[ok] female_shiu_R_seed0  (113.8 min)
+  female_shiu_R_seed0 (ok, t50 23.86)
+[ok] female_shiu_Wdeg2_seed0  (64.8 min)
+  female_shiu_Wdeg2_seed0 (ok, t50 17.53)
+[ok] male_shiu_R_seed0  (198.9 min)
+  male_shiu_R_seed0 (ok, t50 25.41)
+[ok] male_shiu_Wdeg1_seed0  (200.6 min)
+  male_shiu_Wdeg1_seed0 (ok, t50 14.865)
+[ok] male_shiu_Wdeg2_seed0  (200.5 min)
+  male_shiu_Wdeg2_seed0 (ok, t50 14.945)
+
+=== runs ===
+   sex    kind                     run  t50_s  rate_pre_hz  rate_at_m40  slope_hz_per_mV
+female rewired female_shiu_Wdeg1_seed0  17.64         0.00        68.78             6.34
+female    real     female_shiu_R_seed0  23.86         0.00        47.37             3.98
+female rewired female_shiu_Wdeg2_seed0  17.53         0.00        69.94             6.36
+  male    real       male_shiu_R_seed0  25.41        11.27        50.30             3.61
+  male rewired   male_shiu_Wdeg1_seed0  14.86         7.95        90.48             6.33
+  male rewired   male_shiu_Wdeg2_seed0  14.94         5.40        90.80             6.58
+
+=== verdict (H28 fixed before the run) ===
+  female: {"drive": -2.96, "real": 23.86, "rewired": [17.64, 17.53], "gap": 6.28, "real_after_all": true, "frozen_gap": 6.73}
+  male: {"drive": 1.431, "real": 25.41, "rewired": [14.87, 14.95], "gap": 10.5, "real_after_all": true, "frozen_gap": 8.67}
+  H28: "PASS"
+
+stage32 finished 2026-11-17 15:49 (273 min)

@@ -1,0 +1,51 @@
+stage34 B started 2026-11-18 02:51
+=== PART B: ouabain -> runs\20261118_025104_v11_stage34B ===
+139255 neurons, 3732460 connections (whole brain)
+  02:51  female_ouab80_seed0: healthy control started
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  02:51  female_ouab80_seed0: healthy passed, death run started
+139255 neurons, 3732460 connections (whole brain)
+  02:51  female_ouab100_seed0: healthy control started
+  280 neurons had no synapses in the cube file; placed at their marked point
+  internal gaps: 2,295 cubes face a gap inside the brain (10.0%)
+  surface: 4,194 cubes face the outside of the brain (18.2%; gaps < 60 um closed)
+  geometry: 23,045 cubes of 10 um, typical density 11.06 neuron-equivalents per cube, 20.6 cubes per neuron, coupling = real
+  02:52  female_ouab100_seed0: healthy passed, death run started
+150013 neurons, 5174348 connections (whole brain)
+  02:52  male_ouab80_seed0: healthy control started
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  02:53  male_ouab80_seed0: healthy passed, death run started
+150013 neurons, 5174348 connections (whole brain)
+  02:53  male_ouab100_seed0: healthy control started
+  internal gaps: 4,341 cubes face a gap inside the brain (14.1%)
+  surface: 5,828 cubes face the outside of the brain (19.0%; gaps < 60 um closed)
+  geometry: 30,701 cubes of 10 um, typical density 10.16 neuron-equivalents per cube, 31.8 cubes per neuron, coupling = real
+  02:53  male_ouab100_seed0: healthy passed, death run started
+[ok] female_ouab80_seed0  (59.5 min)
+  female_ouab80_seed0 (ok)
+[ok] male_ouab80_seed0  (62.6 min)
+  male_ouab80_seed0 (ok)
+[ok] female_ouab100_seed0  (85.3 min)
+  female_ouab100_seed0 (ok)
+[ok] male_ouab100_seed0  (86.2 min)
+  male_ouab100_seed0 (ok)
+C:\Users\user\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\lib\nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\user\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\lib\nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\user\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\lib\nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\user\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\lib\nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+   sex  block status  run_end_s  frac_cubes_2plus_SD  frac_cubes_any_SD  max_SD_events  onset_s  first_surge_peak_mM    B1      B2  B2_at_plateau
+female    0.8     ok      61.95                  0.0             0.0000              0      NaN                  NaN False NO DATA          False
+female    1.0     ok      61.95                  0.0             0.9993              1   22.900            54.418072 False    PASS           True
+  male    0.8     ok      61.95                  0.0             0.0000              0      NaN                  NaN False NO DATA          False
+  male    1.0     ok      61.95                  0.0             0.9935              1   25.225            54.067341 False    PASS           True
+B1 (repetitive SD in all 4 runs): FAIL   (predicted in row 142: FAIL)
+stage34 finished 2026-11-18 04:19

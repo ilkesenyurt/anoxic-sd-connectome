@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "Anoxic Spreading Depolarization Simulation Based on Drosophila Connectome Data"
+type: software
+authors:
+  - family-names: "Şenyurt"
+    given-names: "İlke Barış"
+    orcid: "https://orcid.org/0009-0001-5999-4500"
+version: "1.1"
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/ilkesenyurt/anoxic-sd-connectome"

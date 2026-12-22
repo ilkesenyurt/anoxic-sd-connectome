@@ -1,0 +1,270 @@
+{
+ "female_real": {
+  "baseline_mM": {
+   "model": 3.166,
+   "runs": [
+    3.164,
+    3.17,
+    3.164
+   ],
+   "fly": "4-5 mM (Armstrong 2011)",
+   "label": "independent",
+   "grade": "CLOSE"
+  },
+  "onset_s": {
+   "model": 20.467,
+   "runs": [
+    20.5,
+    20.45,
+    20.45
+   ],
+   "fly": "20-50 s (fly K electrode)",
+   "label": "partly fitted (E_BASE)",
+   "grade": "PASS"
+  },
+  "K_onset_mM": {
+   "model": 8.425,
+   "runs": [
+    8.407,
+    8.425,
+    8.444
+   ],
+   "fly": "~10 mM",
+   "label": "built in (SD_ON 11)",
+   "grade": "PASS"
+  },
+  "prerise_mM_s": {
+   "model": 0.345,
+   "runs": [
+    0.345,
+    0.346,
+    0.344
+   ],
+   "fly": "~0.2 mM/s",
+   "label": "independent",
+   "grade": "PASS"
+  },
+  "rise_to40_s": {
+   "model": 2.7,
+   "runs": [
+    2.7,
+    2.7,
+    2.7
+   ],
+   "fly": "~5-10 s to 40-55 mM",
+   "label": "partly fitted (SD_RATE)",
+   "grade": "PASS"
+  },
+  "peak_mM": {
+   "model": 53.88,
+   "label": "fitted (SD_KMAX 54)",
+   "grade": "report only"
+  }
+ },
+ "female_rewired": {
+  "baseline_mM": {
+   "model": 3.191,
+   "runs": [
+    3.191,
+    3.192,
+    3.189,
+    3.192,
+    3.193
+   ],
+   "fly": "4-5 mM (Armstrong 2011)",
+   "label": "independent",
+   "grade": "not graded"
+  },
+  "onset_s": {
+   "model": 13.84,
+   "runs": [
+    13.9,
+    13.85,
+    14.05,
+    13.65,
+    13.75
+   ],
+   "fly": "20-50 s (fly K electrode)",
+   "label": "partly fitted (E_BASE)",
+   "grade": "not graded"
+  },
+  "K_onset_mM": {
+   "model": 7.257,
+   "runs": [
+    7.284,
+    7.239,
+    7.273,
+    7.242,
+    7.25
+   ],
+   "fly": "~10 mM",
+   "label": "built in (SD_ON 11)",
+   "grade": "not graded"
+  },
+  "prerise_mM_s": {
+   "model": 0.332,
+   "runs": [
+    0.331,
+    0.332,
+    0.33,
+    0.336,
+    0.331
+   ],
+   "fly": "~0.2 mM/s",
+   "label": "independent",
+   "grade": "not graded"
+  },
+  "rise_to40_s": {
+   "model": 3.04,
+   "runs": [
+    3.0,
+    3.05,
+    3.05,
+    3.05,
+    3.05
+   ],
+   "fly": "~5-10 s to 40-55 mM",
+   "label": "partly fitted (SD_RATE)",
+   "grade": "not graded"
+  },
+  "peak_mM": {
+   "model": 53.49,
+   "label": "fitted (SD_KMAX 54)",
+   "grade": "report only"
+  }
+ },
+ "male_real": {
+  "baseline_mM": {
+   "model": 3.165,
+   "runs": [
+    3.165,
+    3.166,
+    3.166
+   ],
+   "fly": "4-5 mM (Armstrong 2011)",
+   "label": "independent",
+   "grade": "CLOSE"
+  },
+  "onset_s": {
+   "model": 22.867,
+   "runs": [
+    22.9,
+    22.85,
+    22.85
+   ],
+   "fly": "20-50 s (fly K electrode)",
+   "label": "partly fitted (E_BASE)",
+   "grade": "PASS"
+  },
+  "K_onset_mM": {
+   "model": 9.343,
+   "runs": [
+    9.341,
+    9.348,
+    9.342
+   ],
+   "fly": "~10 mM",
+   "label": "built in (SD_ON 11)",
+   "grade": "PASS"
+  },
+  "prerise_mM_s": {
+   "model": 0.367,
+   "runs": [
+    0.366,
+    0.367,
+    0.367
+   ],
+   "fly": "~0.2 mM/s",
+   "label": "independent",
+   "grade": "PASS"
+  },
+  "rise_to40_s": {
+   "model": 2.483,
+   "runs": [
+    2.5,
+    2.475,
+    2.475
+   ],
+   "fly": "~5-10 s to 40-55 mM",
+   "label": "partly fitted (SD_RATE)",
+   "grade": "FAIL"
+  },
+  "peak_mM": {
+   "model": 55.0,
+   "label": "fitted (SD_KMAX 54)",
+   "grade": "report only"
+  }
+ },
+ "male_rewired": {
+  "baseline_mM": {
+   "model": 3.179,
+   "runs": [
+    3.187,
+    3.171,
+    3.165,
+    3.189,
+    3.181
+   ],
+   "fly": "4-5 mM (Armstrong 2011)",
+   "label": "independent",
+   "grade": "not graded"
+  },
+  "onset_s": {
+   "model": 14.165,
+   "runs": [
+    14.15,
+    14.225,
+    14.375,
+    14.025,
+    14.05
+   ],
+   "fly": "20-50 s (fly K electrode)",
+   "label": "partly fitted (E_BASE)",
+   "grade": "not graded"
+  },
+  "K_onset_mM": {
+   "model": 8.525,
+   "runs": [
+    8.514,
+    8.543,
+    8.545,
+    8.52,
+    8.504
+   ],
+   "fly": "~10 mM",
+   "label": "built in (SD_ON 11)",
+   "grade": "not graded"
+  },
+  "prerise_mM_s": {
+   "model": 0.463,
+   "runs": [
+    0.465,
+    0.463,
+    0.46,
+    0.465,
+    0.465
+   ],
+   "fly": "~0.2 mM/s",
+   "label": "independent",
+   "grade": "not graded"
+  },
+  "rise_to40_s": {
+   "model": 2.575,
+   "runs": [
+    2.575,
+    2.575,
+    2.575,
+    2.575,
+    2.575
+   ],
+   "fly": "~5-10 s to 40-55 mM",
+   "label": "partly fitted (SD_RATE)",
+   "grade": "not graded"
+  },
+  "peak_mM": {
+   "model": 55.0,
+   "label": "fitted (SD_KMAX 54)",
+   "grade": "report only"
+  }
+ }
+}
