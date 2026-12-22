@@ -1,0 +1,47 @@
+{
+ "female_vb30": {
+  "real": 20.8,
+  "rewired": [
+   16.51,
+   16.48
+  ],
+  "gap": 4.3,
+  "real_after_all": true,
+  "gap_vs_frozen": -2.43,
+  "first_sd_gap": 3.98
+ },
+ "female_vb35": {
+  "real": 15.78,
+  "rewired": [
+   12.59,
+   12.58
+  ],
+  "gap": 3.19,
+  "real_after_all": true,
+  "gap_vs_frozen": -3.54,
+  "first_sd_gap": 3.16
+ },
+ "male_vb30": {
+  "real": 22.59,
+  "rewired": [
+   16.19,
+   16.3
+  ],
+  "gap": 6.34,
+  "real_after_all": true,
+  "gap_vs_frozen": -2.33,
+  "first_sd_gap": 2.58
+ },
+ "male_vb35": {
+  "real": 17.12,
+  "rewired": [
+   12.24,
+   12.37
+  ],
+  "gap": 4.82,
+  "real_after_all": true,
+  "gap_vs_frozen": -3.86,
+  "first_sd_gap": 3.45
+ },
+ "H30": "PASS"
+}

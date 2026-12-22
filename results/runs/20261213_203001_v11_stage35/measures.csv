@@ -1,0 +1,13 @@
+sex,setting,kind,run,status,t50_s,rate_pre_hz,first_sd_brain_s
+male,vb30,rewired,male_vb30_Wdeg1_seed0,ok,16.19,21.704382286868473,30.755000000000003
+male,vb30,rewired,male_vb30_Wdeg2_seed0,ok,16.3,18.715304673594954,30.825000000000003
+male,vb30,real,male_vb30_R_seed0,ok,22.59,10.667608807236705,33.37
+male,vb35,rewired,male_vb35_Wdeg1_seed0,ok,12.24,21.704382286868473,46.33
+male,vb35,real,male_vb35_R_seed0,ok,17.12,10.667608807236705,49.825
+female,vb30,rewired,female_vb30_Wdeg1_seed0,ok,16.51,19.3575347384295,29.375
+female,vb30,rewired,female_vb30_Wdeg2_seed0,ok,16.48,20.4485548095221,29.3
+female,vb30,real,female_vb30_R_seed0,ok,20.8,8.751459552619295,33.315
+female,vb35,real,female_vb35_R_seed0,ok,15.78,8.751459552619295,47.525
+female,vb35,rewired,female_vb35_Wdeg1_seed0,ok,12.59,19.3575347384295,44.395
+female,vb35,rewired,female_vb35_Wdeg2_seed0,ok,12.58,20.4485548095221,44.33
+male,vb35,rewired,male_vb35_Wdeg2_seed0,ok,12.37,18.715304673594954,46.425

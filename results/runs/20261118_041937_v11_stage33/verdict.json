@@ -1,0 +1,91 @@
+{
+ "female_on9": {
+  "real": 17.08,
+  "rewired": [
+   11.2,
+   11.12
+  ],
+  "gap": 5.92,
+  "real_after_all": true,
+  "gap_vs_frozen": -0.81,
+  "E": 6.0
+ },
+ "female_on9fit": {
+  "real": 20.45,
+  "rewired": [
+   14.27,
+   14.17
+  ],
+  "gap": 6.23,
+  "real_after_all": true,
+  "gap_vs_frozen": -0.5,
+  "E": 11.78
+ },
+ "female_on12": {
+  "real": 22.06,
+  "rewired": [
+   15.06,
+   14.98
+  ],
+  "gap": 7.04,
+  "real_after_all": true,
+  "gap_vs_frozen": 0.3,
+  "E": 6.0
+ },
+ "female_on12fit": {
+  "real": 20.48,
+  "rewired": [
+   13.57,
+   13.51
+  ],
+  "gap": 6.95,
+  "real_after_all": true,
+  "gap_vs_frozen": 0.21,
+  "E": 3.219
+ },
+ "male_on9": {
+  "real": 19.1,
+  "rewired": [
+   11.45,
+   11.35
+  ],
+  "gap": 7.7,
+  "real_after_all": true,
+  "gap_vs_frozen": -0.97,
+  "E": 6.0
+ },
+ "male_on9fit": {
+  "real": 22.57,
+  "rewired": [
+   14.44,
+   14.6
+  ],
+  "gap": 8.06,
+  "real_after_all": true,
+  "gap_vs_frozen": -0.61,
+  "E": 12.0
+ },
+ "male_on12": {
+  "real": 24.29,
+  "rewired": [
+   15.21,
+   15.3
+  ],
+  "gap": 9.04,
+  "real_after_all": true,
+  "gap_vs_frozen": 0.37,
+  "E": 6.0
+ },
+ "male_on12fit": {
+  "real": 22.71,
+  "rewired": [
+   13.73,
+   13.8
+  ],
+  "gap": 8.94,
+  "real_after_all": true,
+  "gap_vs_frozen": 0.27,
+  "E": 3.197
+ },
+ "H29": "PASS"
+}

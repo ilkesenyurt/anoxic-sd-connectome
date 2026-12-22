@@ -1,0 +1,93 @@
+{
+ "keep_female": {
+  "n": 3,
+  "recoveries": [
+   0.97,
+   0.94,
+   0.97
+  ],
+  "mean": 0.96,
+  "sd": 0.02
+ },
+ "keepEI_female": {
+  "n": 3,
+  "recoveries": [
+   0.51,
+   0.53,
+   0.5
+  ],
+  "mean": 0.51,
+  "sd": 0.01
+ },
+ "keepEIs_female": {
+  "n": 3,
+  "recoveries": [
+   0.46,
+   0.5,
+   0.46
+  ],
+  "mean": 0.47,
+  "sd": 0.02
+ },
+ "keepShuf_female": {
+  "n": 3,
+  "recoveries": [
+   0.91,
+   0.94,
+   0.94
+  ],
+  "mean": 0.93,
+  "sd": 0.02
+ },
+ "keep_male": {
+  "n": 3,
+  "recoveries": [
+   0.73,
+   0.73,
+   0.72
+  ],
+  "mean": 0.73,
+  "sd": 0.0
+ },
+ "keepEI_male": {
+  "n": 3,
+  "recoveries": [
+   0.43,
+   0.44,
+   0.43
+  ],
+  "mean": 0.43,
+  "sd": 0.01
+ },
+ "keepEIs_male": {
+  "n": 3,
+  "recoveries": [
+   0.37,
+   0.37,
+   0.37
+  ],
+  "mean": 0.37,
+  "sd": 0.0
+ },
+ "keepShuf_male": {
+  "n": 3,
+  "recoveries": [
+   0.74,
+   0.75,
+   0.76
+  ],
+  "mean": 0.75,
+  "sd": 0.01
+ },
+ "g_female": 0.95,
+ "f_female": -0.1,
+ "H17_reading_female": "partly general",
+ "H18_reading_female": "strength explains little",
+ "g_male": 1.06,
+ "f_male": -0.21,
+ "H17_reading_male": "partly general",
+ "H18_reading_male": "strength explains little",
+ "H22": "PASS",
+ "H23": "PASS",
+ "H24": "PASS"
+}

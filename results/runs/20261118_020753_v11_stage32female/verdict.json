@@ -1,0 +1,16 @@
+{
+ "female": "NOT VALID: no stable state near the healthy rate (11.10 +- 1 Hz)",
+ "male": {
+  "drive": 1.431,
+  "real": 25.41,
+  "rewired": [
+   14.87,
+   14.95
+  ],
+  "gap": 10.5,
+  "real_after_all": true,
+  "frozen_gap": 8.67,
+  "source": "runs\\20261117_111629_v11_stage32"
+ },
+ "H28": "female NOT VALID (no stable state); male PASS"
+}

@@ -1,0 +1,163 @@
+{
+ "female_D385": {
+  "real": 18.76,
+  "rewired": [
+   12.52,
+   12.43
+  ],
+  "gap": 6.29,
+  "real_after_all": true,
+  "real_shift_vs_frozen": -1.75,
+  "gap_vs_frozen": -0.44
+ },
+ "female_D490": {
+  "real": 19.34,
+  "rewired": [
+   12.88,
+   12.8
+  ],
+  "gap": 6.5,
+  "real_after_all": true,
+  "real_shift_vs_frozen": -1.17,
+  "gap_vs_frozen": -0.23
+ },
+ "female_D1540": {
+  "real": 22.66,
+  "rewired": [
+   15.74,
+   15.66
+  ],
+  "gap": 6.96,
+  "real_after_all": true,
+  "real_shift_vs_frozen": 2.15,
+  "gap_vs_frozen": 0.23
+ },
+ "female_D490fit": {
+  "real": 19.25,
+  "rewired": [
+   12.75,
+   12.68
+  ],
+  "gap": 6.54,
+  "real_after_all": true,
+  "real_shift_vs_frozen": -1.26,
+  "gap_vs_frozen": -0.19
+ },
+ "female_edgeActive": {
+  "real": 21.3,
+  "rewired": [
+   14.37,
+   14.29
+  ],
+  "gap": 6.97,
+  "real_after_all": true,
+  "real_shift_vs_frozen": 0.79,
+  "gap_vs_frozen": 0.24
+ },
+ "female_edgeBalanced": {
+  "real": 17.32,
+  "rewired": [
+   12.46,
+   12.4
+  ],
+  "gap": 4.88,
+  "real_after_all": true,
+  "real_shift_vs_frozen": -3.2,
+  "gap_vs_frozen": -1.85
+ },
+ "female_edgeFloor": {
+  "real": 24.59,
+  "rewired": [
+   15.66,
+   15.56
+  ],
+  "gap": 8.98,
+  "real_after_all": true,
+  "real_shift_vs_frozen": 4.08,
+  "gap_vs_frozen": 2.24
+ },
+ "male_D385": {
+  "real": 20.59,
+  "rewired": [
+   12.75,
+   12.86
+  ],
+  "gap": 7.78,
+  "real_after_all": true,
+  "real_shift_vs_frozen": -2.12,
+  "gap_vs_frozen": -0.89
+ },
+ "male_D490": {
+  "real": 21.29,
+  "rewired": [
+   13.11,
+   13.21
+  ],
+  "gap": 8.12,
+  "real_after_all": true,
+  "real_shift_vs_frozen": -1.43,
+  "gap_vs_frozen": -0.55
+ },
+ "male_D1540": {
+  "real": 25.16,
+  "rewired": [
+   15.63,
+   15.71
+  ],
+  "gap": 9.48,
+  "real_after_all": true,
+  "real_shift_vs_frozen": 2.45,
+  "gap_vs_frozen": 0.81
+ },
+ "male_D490fit": {
+  "real": 21.14,
+  "rewired": [
+   12.93,
+   13.04
+  ],
+  "gap": 8.16,
+  "real_after_all": true,
+  "real_shift_vs_frozen": -1.57,
+  "gap_vs_frozen": -0.51
+ },
+ "male_edgeActive": {
+  "real": 23.47,
+  "rewired": [
+   14.49,
+   14.59
+  ],
+  "gap": 8.93,
+  "real_after_all": true,
+  "real_shift_vs_frozen": 0.76,
+  "gap_vs_frozen": 0.26
+ },
+ "male_edgeBalanced": {
+  "real": 19.01,
+  "rewired": [
+   12.64,
+   12.71
+  ],
+  "gap": 6.34,
+  "real_after_all": true,
+  "real_shift_vs_frozen": -3.7,
+  "gap_vs_frozen": -2.34
+ },
+ "male_edgeFloor": {
+  "real": 27.14,
+  "rewired": [
+   15.67,
+   15.79
+  ],
+  "gap": 11.42,
+  "real_after_all": true,
+  "real_shift_vs_frozen": 4.43,
+  "gap_vs_frozen": 2.75
+ },
+ "H20": "PASS",
+ "H21": "PASS",
+ "H25": "PASS",
+ "expectation_gap_larger_at_lower_D": {
+  "female": false,
+  "male": false
+ }
+}

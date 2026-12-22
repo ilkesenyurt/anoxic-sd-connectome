@@ -1,0 +1,5 @@
+sex,block,status,run_end_s,frac_cubes_2plus_SD,frac_cubes_any_SD,max_SD_events,onset_s,first_surge_peak_mM,B1,B2,B2_at_plateau
+female,0.8,ok,61.95,0.0,0.0,0,,,False,NO DATA,False
+female,1.0,ok,61.95,0.0,0.9993,1,22.9,54.41807174682617,False,PASS,True
+male,0.8,ok,61.95,0.0,0.0,0,,,False,NO DATA,False
+male,1.0,ok,61.95,0.0,0.9935,1,25.225,54.06734085083008,False,PASS,True

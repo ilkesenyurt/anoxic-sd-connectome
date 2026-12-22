@@ -1,0 +1,47 @@
+{
+ "drive": {
+  "female": 2.2459,
+  "male": 0.5671
+ },
+ "female": {
+  "gaba05": {
+   "real": 17.34,
+   "rewired": [
+    11.03,
+    11.07
+   ],
+   "gap": 6.28
+  },
+  "control": {
+   "real": 21.91,
+   "rewired": [
+    14.74,
+    14.67
+   ],
+   "gap": 7.21
+  },
+  "ratio": 0.871,
+  "interpretable": true
+ },
+ "male": {
+  "gaba05": {
+   "real": 22.05,
+   "rewired": [
+    13.16,
+    12.9
+   ],
+   "gap": 9.01
+  },
+  "control": {
+   "real": 26.99,
+   "rewired": [
+    16.7,
+    16.85
+   ],
+   "gap": 10.21
+  },
+  "ratio": 0.882,
+  "interpretable": true
+ },
+ "H31": "NOT SUPPORTED: ratio >= 0.67 in both sexes"
+}
